@@ -4,5 +4,5 @@
 * Axios calls need to be made
 * Router route needs to be made
 
-*[Axios Mocker](https://github.com/eshengsky/axios-mocker)
-*[Axios Chrome Messaging Adapter](https://github.com/dzetah/axios-chrome-messaging-adapter)
+* [Axios Mocker](https://github.com/eshengsky/axios-mocker)
+* [Axios Chrome Messaging Adapter](https://github.com/dzetah/axios-chrome-messaging-adapter)
