@@ -13,3 +13,6 @@ How to use the extension right now:
 - Go to the extensions page in your Chrome/Brave browser.
 - Toggle Developer mode
 - Load package (The markjoy repo)
+
+RESOURCES:
+- [How to use FETCH api and CRUD operations within our popup.js file](https://medium.com/@9cv9official/what-are-get-post-put-patch-delete-a-walkthrough-with-javascripts-fetch-api-17be31755d28)
